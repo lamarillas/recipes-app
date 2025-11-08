@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "recipies-app": {
+    "recipes-book-front": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -17,7 +17,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/recipies-app",
+            "outputPath": "dist/recipes-book-front",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -64,10 +64,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "recipies-app:build:production"
+              "buildTarget": "recipes-book-front:build:production"
             },
             "development": {
-              "buildTarget": "recipies-app:build:development"
+              "buildTarget": "recipes-book-front:build:development"
             }
           },
           "defaultConfiguration": "development"
